@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
@@ -22,3 +23,6 @@ View your app in AI Studio: https://ai.studio/apps/c0465c8c-f69f-471d-8eec-9eaac
 =======
 # Meridian-with-Devops
 >>>>>>> 8381ac854d53a91afa5bfa75d53762045e9c1c7e
+=======
+# Meridian-with-Devops
+>>>>>>> ad5760c62c6b4610e71065d0b266c983cb095cf9
